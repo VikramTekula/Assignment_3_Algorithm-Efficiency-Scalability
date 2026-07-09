@@ -27,11 +27,6 @@ Contains:
 
 ## Running the Project
 
-Install dependencies:
-
-pip install -r requirements.txt
-
-
 Run Quicksort analysis:
 
 python randomized_quicksort_analysis.py
